@@ -1,12 +1,15 @@
 {
-  "verze": "5.5.53",
+  "verze": "5.5.54",
   "datum": "12. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.53/DataSorter.AI_Setup_v5.5.53.exe",
-  "sha256": "E12FC0D6948A317315712C23B70A0A2B0866539BD6AFD3877C6B571958192B54",
-  "velikost": 3139072,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.54/DataSorter.AI_Setup_v5.5.54.exe",
+  "sha256": "42C3D89393A665764EBE37A3CF273AB20EC4EDCBCA418A0A0C68DC9DFD2BFFA9",
+  "velikost": 3152384,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
-  "novinky": [],
+  "novinky": [
+    "Okna průběhu: nové animace ve stylu programu – Přesné duplicity, Popelář, Pokročilé třídění, přesuny, sloučení a vracení, mazání kopií, uložení a načtení práce i vracení Turba.",
+    "Mazání bitových duplicit má vlastní okno průběhu a dá se zrušit."
+  ],
   "opraveno": [
-    "Souborové moduly (Popelář, Přesné duplicity, Turbo a Pokročilé třídění): Optimalizace a opravy chyb."
+    "Pokročilé třídění: dlaždice „Ostatní“ v okně průběhu je součet všech ostatních kategorií z hlavního okna."
   ]
 }
