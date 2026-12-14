@@ -1,21 +1,20 @@
 {
-  "verze": "5.5.85",
+  "verze": "5.5.95",
   "datum": "14. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.85/DataSorter.AI_Setup_v5.5.85.exe",
-  "sha256": "346E227FE4E27E83120A3EB2547AF2CDC234E6F33082784D76EB74A049254C98",
-  "velikost": 3237888,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.95/DataSorter.AI_Setup_v5.5.95.exe",
+  "sha256": "E7AB61D5A584D0F27475157DEF67A538C63BA8E7E384AAB13D8724C5B89A27DF",
+  "velikost": 3261952,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Foto duplicity a Revize výsledků (třídící konzole) jsou dokončené – GOLD, bez kritických chyb.",
-    "Revize výsledků – nový vzhled pro fotky i videa: klávesy přímo v tlačítkách i v liště pod fotkami, symbol typu skupiny, volby pro skupinu v rámečku a zavírací křížek na celé obrazovce.",
-    "Bubliny u ikonek palubky, přehled kláves (F1 nebo ?) a upozornění na nepotvrzené změny při zavření konzole.",
-    "Okno i celá obrazovka mají stejné ovládání; „Zahodit vše“ (X) je stejné na všech kartách.",
-    "◆ Užitečné ze smogu se ukládají do knihovny hlavního zdroje, ne do výsledků – nesmažou se s nimi.",
-    "Editor polohy GPS ukáže uloženou polohu fotky i s adresou."
+    "Video duplicity jsou dokončené – GOLD, bez kritických chyb.",
+    "Video duplicity mají dva režimy: rychlou Klapku a důkladného Scénáristu (výchozí, nahradil Střihače i Režiséra – uložená volba se převede).",
+    "Po startu nabídnou Video duplicity pokračování v rozdělané práci, zahození přebírání nebo čistý stůl – stejně jako fotky.",
+    "Diagnostika analýzy funguje i u Video duplicit – po analýze uloží ZIP na plochu (Pokročilé → Diagnostika).",
+    "Ve videích vždy zůstane originál: ne jeho převod (ani s vyšším datovým tokem nebo zvětšený), ne kopie bez zvuku, ne mírně useknutá kopie.",
+    "Zrychlené nebo zpomalené video se už nebere jako zkrácená verze a zkrácená verze v lepší kvalitě než celé video se nepřesune – rozhodneš sám.",
+    "Víc zdrojů: další zdroje se z minula obnoví jen k nedokončené revizi."
   ],
   "opraveno": [
-    "Konzole je rychlá i s fotkami 200 Mpx – potvrzení a přechod na další skupinu už nezamrzá.",
-    "Prázdná poloha GPS (Samsung 200 Mpx) už se nebere jako „má polohu“ a zápis polohy se vždy ověří.",
-    "Drobné opravy konzole (klávesy 1–9, Ctrl+písmeno, přesunuté a zamčené skupiny, hromadné schválení)."
+    "Pokročilé třídění už nepovažuje zdravé GIFy a PNG za poškozené a souhrn rozlišuje soubory jen s nulami a nečitelné."
   ]
 }
