@@ -1,20 +1,23 @@
 {
-  "verze": "5.5.95",
-  "datum": "14. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.5.95/DataSorter.AI_Setup_v5.5.95.exe",
-  "sha256": "E7AB61D5A584D0F27475157DEF67A538C63BA8E7E384AAB13D8724C5B89A27DF",
-  "velikost": 3261952,
+  "verze": "5.6.1",
+  "datum": "15. 12. 2026",
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v.5.6.1/DataSorter.AI_Setup_v5.6.1.exe",
+  "sha256": "B8F686A5E3AB55A49BD37FF1A731CBD34EEEC384BD1E34303F7C92400DFF9215",
+  "velikost": 3299328,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Video duplicity jsou dokončené – GOLD, bez kritických chyb.",
-    "Video duplicity mají dva režimy: rychlou Klapku a důkladného Scénáristu (výchozí, nahradil Střihače i Režiséra – uložená volba se převede).",
-    "Po startu nabídnou Video duplicity pokračování v rozdělané práci, zahození přebírání nebo čistý stůl – stejně jako fotky.",
-    "Diagnostika analýzy funguje i u Video duplicit – po analýze uloží ZIP na plochu (Pokročilé → Diagnostika).",
-    "Ve videích vždy zůstane originál: ne jeho převod (ani s vyšším datovým tokem nebo zvětšený), ne kopie bez zvuku, ne mírně useknutá kopie.",
-    "Zrychlené nebo zpomalené video se už nebere jako zkrácená verze a zkrácená verze v lepší kvalitě než celé video se nepřesune – rozhodneš sám.",
-    "Víc zdrojů: další zdroje se z minula obnoví jen k nedokončené revizi."
+    "Pracovní data a logy všech funkcí (mezipaměť, náhledy, plány, záznamy přesunů, logy Třídění a Přesných duplicit) jsou na jednom místě v C:\\DataSorter – snadno se najdou i smažou; starší data se převedou sama.",
+    "„Smazat všechno a začít znovu“ (O programu) vyčistí paměť programu pro všechny složky najednou.",
+    "Analýza se nespustí bez dostatku volného místa (aspoň 3 GB).",
+    "Po každé úspěšné analýze je ve výsledcích souhrnný analytický ZIP.",
+    "Výběr režimu AI u fotek i videí jsou dvě přehledné karty s ikonou a popisem místo roletky.",
+    "Indiana Jones odchází do důchodu – Poctivý archeolog je podle měření přesnější i rychlejší a stává se výchozím.",
+    "Režisér a Střihač odcházejí do důchodu taky – ve Video duplicitách převzal štafetu Scénárista, nově s vlastní ikonou.",
+    "Okno se otevře tak velké, aby se do něj vešel celý obsah; na menších displejích maximalizované.",
+    "⚙ Pokročilé je malé tlačítko mezi Analyzovat a Stop – u fotek i u videí (u videí s diagnostikou do ZIPu).",
+    "Uložit / Načíst práci je dočasně vypnuto – připravujeme novou verzi."
   ],
   "opraveno": [
-    "Pokročilé třídění už nepovažuje zdravé GIFy a PNG za poškozené a souhrn rozlišuje soubory jen s nulami a nečitelné."
+    "Dočtení polohy GPS přes ExifTool už neselže kvůli jedné vadné fotce."
   ]
 }
