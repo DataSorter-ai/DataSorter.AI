@@ -1,23 +1,14 @@
 {
-  "verze": "5.6.1",
+  "verze": "5.6.11",
   "datum": "15. 12. 2026",
-  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v.5.6.1/DataSorter.AI_Setup_v5.6.1.exe",
-  "sha256": "B8F686A5E3AB55A49BD37FF1A731CBD34EEEC384BD1E34303F7C92400DFF9215",
-  "velikost": 3299328,
+  "instalator": "https://github.com/dosekv/DataSorter.AI/releases/download/v5.6.11/DataSorter.AI_Setup_v5.6.11.exe",
+  "sha256": "2D75F4F2055344B36A9312D0C37E79B88C9A25939FD225536A755EAC2C073721",
+  "velikost": 3300352,
   "stranka": "https://github.com/dosekv/DataSorter.AI/releases/latest",
   "novinky": [
-    "Pracovní data a logy všech funkcí (mezipaměť, náhledy, plány, záznamy přesunů, logy Třídění a Přesných duplicit) jsou na jednom místě v C:\\DataSorter – snadno se najdou i smažou; starší data se převedou sama.",
-    "„Smazat všechno a začít znovu“ (O programu) vyčistí paměť programu pro všechny složky najednou.",
-    "Analýza se nespustí bez dostatku volného místa (aspoň 3 GB).",
-    "Po každé úspěšné analýze je ve výsledcích souhrnný analytický ZIP.",
-    "Výběr režimu AI u fotek i videí jsou dvě přehledné karty s ikonou a popisem místo roletky.",
-    "Indiana Jones odchází do důchodu – Poctivý archeolog je podle měření přesnější i rychlejší a stává se výchozím.",
-    "Režisér a Střihač odcházejí do důchodu taky – ve Video duplicitách převzal štafetu Scénárista, nově s vlastní ikonou.",
-    "Okno se otevře tak velké, aby se do něj vešel celý obsah; na menších displejích maximalizované.",
-    "⚙ Pokročilé je malé tlačítko mezi Analyzovat a Stop – u fotek i u videí (u videí s diagnostikou do ZIPu).",
-    "Uložit / Načíst práci je dočasně vypnuto – připravujeme novou verzi."
+    "Revize při víc zdrojích: filtr „V hlavním zdroji není“ (ALFA) ukáže skupiny, které jsou jen na vedlejších discích – po sloučení se do hlavního zdroje dostane jen jedna, nejlepší kopie.",
+    "Třídící konzole mluví všude o skupinách: „2. skupina duplicit · 2 fotky“, nadpis „Skupina duplicit 4 z 216“ – stejně jako hlášky „zbývá X skupin“.",
+    "Popelář už nenechává seznam smazaného ve vyklízené složce – je s ostatními záznamy v C:\\DataSorter."
   ],
-  "opraveno": [
-    "Dočtení polohy GPS přes ExifTool už neselže kvůli jedné vadné fotce."
-  ]
+  "opraveno": []
 }
