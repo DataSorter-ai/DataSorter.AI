@@ -1,14 +1,21 @@
 {
-  "verze": "5.6.12",
-  "datum": "15. 12. 2026",
-  "instalator": "https://github.com/DataSorter-ai/DataSorter.AI/releases/download/v5.6.12/DataSorter.AI_Setup_v5.6.12.exe",
-  "sha256": "866A6A244474CCF9D6931FE5536960D0C94B3D2CECF8A62B1CAD83FEA7EA11D0",
-  "velikost": 3304448,
+  "verze": "5.7.00",
+  "datum": "19. 12. 2026",
+  "instalator": "https://github.com/DataSorter-ai/DataSorter.AI/releases/download/v5.7.00/DataSorter.AI_Setup_v5.7.00.exe",
+  "sha256": "0ABBF4BBBDE35F7FF684EF00F999D72937909AB02EE181458AC9388CC7EEF474",
+  "velikost": 3374080,
   "stranka": "https://datasorter-ai.github.io",
   "novinky": [
-    "Revize při víc zdrojích: filtr „Ve zdroji není – unikáty“ (ALFA) ukáže fotky a videa z vedlejších disků, které v hlavním zdroji nejsou a sloučení je tam přenese – po zdrojích a měsících, jen k nahlédnutí.",
-    "Filtr „V hlavním zdroji není“ se jmenuje „Ve zdroji není – skupiny“.",
-    "Aktualizace se nově stahují z organizace DataSorter-ai (web datasorter-ai.github.io)."
+    "Turbo třídění pozná i stejné dokumenty Wordu, Excelu a PowerPointu, které se liší jen skrytými údaji (třeba po opakovaném stažení ze SharePointu nebo Teams).",
+    "Přesné duplicity (BETA) prohledají víc disků najednou a originály sloučí do hlavního zdroje – každý disk do složky „DATA Z <název disku> (číslo svazku)“.",
+    "Rychlá detekce (vzorky nad 100 MB) i pro víc zdrojů; před smazáním nebo přesunem se vždy ověří celé SHA-256.",
+    "Přehledný souhrn Přesných duplicit s tabulkou výsledků po zdrojích.",
+    "Foto, Video i Přesné duplicity mají stejný výběr vedlejších zdrojů.",
+    "Velikosti od 1 TB se ukazují v TB se třemi desetinnými místy.",
+    "V okně O programu je odkaz na web aplikace."
   ],
-  "opraveno": []
+  "opraveno": [
+    "Rychlejší mazání kopií – originál se ověří jen jednou, ne u každé kopie zvlášť.",
+    "Instalátor ukazoval starou verzi 5.4.03."
+  ]
 }
