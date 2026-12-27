@@ -1,15 +1,31 @@
 {
-  "verze": "5.7.01",
-  "datum": "19. 12. 2026",
-  "instalator": "https://github.com/DataSorter-ai/DataSorter.AI/releases/download/v5.7.01/DataSorter.AI_Setup_v5.7.01.exe",
-  "sha256": "EDF58D3631049848683020D98EC1064976D8995D583CE119A20F98FABF825B30",
-  "velikost": 3392512,
+  "verze": "5.7.68",
+  "datum": "27. 12. 2026",
+  "instalator": "https://github.com/DataSorter-ai/DataSorter.AI/releases/download/v5.7.68/DataSorter.AI_Setup_v5.7.68.exe",
+  "sha256": "B7FE1AEABCDE1BBA3E111830A3EC79A40B57201DCE15E104E6B9EA2478A465B6",
+  "velikost": 3569664,
   "stranka": "https://datasorter-ai.github.io",
   "novinky": [
-    "Přesné duplicity: složky se sloučenými originály se jmenují „= DATA Z <název disku> (číslo svazku) - složka =“, takže jsou v seznamu složek vždy nahoře.",
-    "Pokročilé třídění pozná i stejné dokumenty Wordu, Excelu a PowerPointu, které se liší jen skrytými údaji (třeba po opakovaném stažení ze SharePointu nebo Teams) – stejně jako Turbo."
+    "Počítače s AMD Ryzen AI (řady 300, 400 a Max): AI může počítat na NPU (experimentální). Použije se až po úspěšném Testu NPU (Pokročilé).",
+    "Na počítačích s NPU, ale bez grafiky vhodné pro AI, je NPU při nové instalaci rovnou zapnutá.",
+    "Video duplicity: na počítačích s NPU, ale bez grafiky vhodné pro AI (Snapdragon, Radeon 840M), je Scénárista zašedlý – Klapka tam počítá na NPU.",
+    "Turbo třídění: na discích exFAT jde do jedné složky až 10 000 fotek (dřív 5 000).",
+    "Video duplicity: poloha GPS u videí – mapa i zápis polohy jako u fotek (MOV, MP4, M4V).",
+    "Pokročilé třídění spáruje Live Photo (fotka + video z iPhonu), i když mají každá jiný název.",
+    "Uložit / Načíst práci zase funguje – ve Foto i Video duplicitách. Rozpracovanou práci přeneseš na jiný počítač; disky tam musí mít stejná písmena (seznam je v souboru DISKY.txt).",
+    "Přesné duplicity najdou i dokumenty Wordu, Excelu a PowerPointu se stejným obsahem, které se liší jen skrytými údaji (autor, datum uložení). Kopie jdou do vlastní podsložky „OBSAHOVĚ SHODNÉ DOKUMENTY OFFICE“.",
+    "Přesné duplicity si pamatují otisky přečtených souborů – další hledání na stejném disku čte jen nové a změněné soubory.",
+    "Přerušené hledání (pád, restart Windows nebo Zastavit) jde navázat – karta Přesné duplicity to sama nabídne."
   ],
   "opraveno": [
-    "Po Turbu, Pokročilém třídění a sloučení se úplně prázdná zdrojová složka smaže (nikdy celý disk ani systémové složky)."
+    "Video duplicity: Klapka s NPU a hledáním zkrácených verzí už nekončí chybou (Snapdragon).",
+    "Radeon 840M se pro AI nepoužívá – mohl shodit grafický ovladač Windows. Počítá NPU nebo procesor.",
+    "Pokročilé třídění: fotky a videa bez data uvnitř dostanou z názvu souboru i čas pořízení (dřív jen den a 00:00:00).",
+    "Pokročilé třídění: doplňování autora do dokumentů je při nové instalaci vypnuté (Pokročilé volby třídění).",
+    "Pokročilé třídění: značka přístroje se už nehádá z náhodných znaků v názvu souboru.",
+    "Foto duplicity: když analýza nic nenašla, už netvrdí „Vše přesunuto“.",
+    "„Smazat všechno a začít znovu“ smaže i pracovní data složek, jejichž název začíná zvláštním znakem.",
+    "Zápis polohy a data zvládne i soubory „jen pro čtení“.",
+    "Ladění jádra AI pro zlepšení a zefektivnění detekce."
   ]
 }
