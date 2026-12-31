@@ -1,0 +1,25 @@
+{
+  "verze": "1.0.00",
+  "datum": "31. 12. 2026",
+  "instalator": "https://github.com/DataSorter-ai/DataSorter.AI/releases/download/v1.0.00/DataSorter.AI_Setup_v1.0.00.exe",
+  "sha256": "BC3C42BA2C26AEB2DCB916717A300EE1853CEA0441FEE9452CF26B556107F74C",
+  "velikost": 3659776,
+  "stranka": "https://datasorter-ai.github.io",
+  "novinky": [
+    "DataSorter GOLD: první ostrá verze. GOLD 1.0.00 navazuje na 5.8.10, odteď se čísluje znovu od začátku.",
+    "Víc zdrojů a sloučení na hlavní disk: konec zkušebního provozu ve Foto, Video i Přesných duplicitách.",
+    "Souborová konzole: po třídění ukáže, jaké typy souborů máš, co to asi je, otevře je v Průzkumníku a umí mazat po typech.",
+    "Turbo třídění: fotky a videa jdou na všech discích po 10 000 do podsložek set01, set02… (na FAT32 po 5 000). Dřív byla na discích NTFS jedna obří složka."
+  ],
+  "opraveno": [
+    "Pokročilé třídění: videa z iPhonu a Androidu mají správný čas natočení (dřív o hodinu nebo dvě méně).",
+    "Pokročilé třídění: videa ze Samsungu jsou ve stejné složce jako fotky z téhož telefonu.",
+    "Uložit / Načíst práci: s načtenou Foto prací se ukáže i Video téhož zdroje a naopak.",
+    "Sloučení na hlavní disk: okno před spuštěním ukáže správný počet souborů.",
+    "Počítače s ARM (Snapdragon): program už nespadne při přepnutí napájení na nejlepší výkon na začátku úlohy.",
+    "Přesné duplicity, víc zdrojů: po pádu uprostřed sloučení se uklidí rozkopírovaný soubor.",
+    "Pokročilé třídění: záznam už netvrdí, že doplnil autora do Wordu, Excelu nebo ODT. Zapsat ho umí jen do PDF.",
+    "Pokročilé třídění: fotky a videa z Androidu bez údaje o přístroji už nekončí ve složce Apple_iPhone.",
+    "A další opravy, viz CHANGELOG.txt."
+  ]
+}
